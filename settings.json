@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "cocopops67.aternos.me",
+    "port": 27508,
     "version": "",
     "try-creative": false
   },
@@ -74,7 +74,7 @@
   },
   "discord": {
     "enabled": false,
-    "webhookUrl": "YOUR_DISCORD_WEBHOOK_URL_HERE",
+    "webhookUrl": "https://discord.com/api/webhooks/1585718636973265007/O2DihSkM2gOgv0D7Gorr-ZnLYfDef-L7tTDtU9sHYOj_F7AK3Wuc_TfSHX3LxdlpwNpG",
     "events": {
       "connect": true,
       "disconnect": true,
